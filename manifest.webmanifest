@@ -1,0 +1,44 @@
+{
+  "name": "Études sur le manhaj — Cheikh Pr Dr Sulaymân ibn Salîm Allah ar-Ruhaylî",
+  "short_name": "Manhaj",
+  "description": "Traduction française intégrale de « Dirâsât fî al-Manhaj » (Études sur le manhaj) de Cheikh Sulaymân ar-Ruhaylî : la voie des pieux prédécesseurs, ses fondements, et les sectes et personnalités qui l'ont contredite.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1f5f4f",
+  "background_color": "#f7f3ea",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
