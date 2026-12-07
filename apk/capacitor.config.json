@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.etudesmanhaj",
+  "appName": "Études sur le manhaj",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
